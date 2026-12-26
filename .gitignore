@@ -1,0 +1,25 @@
+# Raw and generated inputs and per-sample outputs must stay local.
+/work/
+/data/
+/cache/
+/refits/
+/results/
+/.venv/
+__pycache__/
+*.py[cod]
+*.npz
+*.npy
+*.pkl
+*.joblib
+*.parquet
+*.h5
+*.cif
+*.xyz
+*.id
+*.label
+*.xls*
+*.zip
+*.tar*
+*.gz
+*.csv
+!/reference/*.csv
